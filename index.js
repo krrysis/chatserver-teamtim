@@ -1,7 +1,7 @@
 const express = require('express');
 const app = express();
 const http = require('http').createServer(app);
-const io = require('socket.io')(http);
+const io = require('socket.io')(http, { allowEIO3: true });
 var formidable = require('formidable');
 var list_user = {};
 let port = process.env.PORT || 3000;
